@@ -1,8 +1,8 @@
-1.07 	The TruQuant (IQQ) protocol
-“IQQ”
-Identification:   	Confidence in identifying common and new metabolites
-Quantification: 	Comprehensive correction of analytical and biological variability for all analytes
-Quality Control: Convenient and automated tools for assuring reproducibility within/across studies
+1.07 	The TruQuant (IQQ) protocol 
+“IQQ” = 
+*Identification:   	Confidence in identifying common and new metabolites
+*Quantification: 	Comprehensive correction of analytical and biological variability for all analytes
+*Quality Control: Convenient and automated tools for assuring reproducibility within/across studies
 
 The TruQuant measurement system is a total metabolomics workflow designed to meet the following objectives:
 * Daily instrument QA/QC.
