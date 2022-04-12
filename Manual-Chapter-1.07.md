@@ -39,10 +39,10 @@ Points to note:
 3. Identities determined in LTRS are transferred for use in a Targeted analysis in the Phenotypic samples.  Since the amount of IS present in the Phenotypic samples is comparable to that in the LTRS, their chromatographic and MS behavior is generally similar, so a targeted analysis based on LTRS will find all of the same standards and their associated natural abundance isotopomers.  To assure similarity, the LTRS injections are, ideally, randomly distributed within the body of the experimental Phenotypic samples.
 4. The Phenotypic samples do not require secondary identity verification, so they are analyzed with all primary scans for better quantitative accuracy. 
 5. The LTRS is a Standard Reference sample that will always have the same chemical composition.  Daily QA/QC is determined by:
-> 5.a	The number of compounds found each day and the strength of their signal is a QA on sensitivity
-> 5.b	The retention time for each compound is a QA on the chromatography
-> 5.c	The ratio of in-source fragments to parent compounds for a few selected compounds
-> 5.d	 The total signal for all compounds is a QA on injection accuracy
+5. a	The number of compounds found each day and the strength of their signal is a QA on sensitivity
+5. b	The retention time for each compound is a QA on the chromatography
+5. c	The ratio of in-source fragments to parent compounds for a few selected compounds
+5. d	 The total signal for all compounds is a QA on injection accuracy
 
 The ability to achieve a high-quality quantitation and a high-quality compound identification rests between the use of both Standards, and the ability to subject the same chromatographic analysis to two different ms analyses.  In addition to the greater number of scans afforded each compound in the phenotypic samples, and therefore greater quantitative resolution, the IROA-IS provides other quantitative enhancements.
 Since the quantity and concentration of IROA-IS are the same in all samples over any number of days, the actual quantity of any standard compound is always the same in all samples. Despite this, their peak heights will vary according to the amount of ion suppression that each compound in its particular microenvironment is subjected to.  
