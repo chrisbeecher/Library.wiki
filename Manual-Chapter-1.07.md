@@ -1,4 +1,5 @@
 1.07 	The TruQuant (IQQ) protocol 
+
 “IQQ” = 
 * Identification:   	Confidence in identifying common and new metabolites
 * Quantification: 	Comprehensive correction of analytical and biological variability for all analytes
