@@ -95,5 +95,13 @@ Using an IROA-labeled Standard, all peaks may be easily identified according to 
 
 Fundamental to the IROA concepts (and inherent in the name Isotopic Ratio Outlier Analysis) is the fact that the ratio of the C-12 envelope to the C-13 envelope is unaffected by suppression even though both the C-12 and C-13 isotopomeric sets may be strongly suppressed.  This has afforded a mechanism for suppression correction that has been built into ClusterFinder.  Once suppression is corrected for MSTUS algorithms are employed to provide a very accurate mechanism for the normalization of samples against sample to sample variances.  This version of ClusterFinder outputs three values: 1) the raw (suppressed) values seen; 2) a suppression-corrected value; and 3) a normalized (suppression-corrected and normalized) value.  
 
+## 1.06 	The Fluxomic IROA® protocol
 
+In a typical Fluxomic experiment (Figure 1 10), all samples are fully labeled in-vivo at 5% U-13C to completely label all metabolic pools so that they may be distinguished as metabolic pools, and not artifacts. The number of carbons in the compounds representing each metabolic pool is easily determined from the height of its M+1 and therefore the normal shape of its envelope is known.  The flux of any specific precursor (e.g. glucose, amino acids, etc.) enriched at 99% U-13C introduced into the metabolic system under study into any metabolic pool may be determined by examining the envelope for any perturbation. 
+
+![image](https://user-images.githubusercontent.com/101926632/163017732-003a1e79-4e62-42e7-8172-b7768adc9dfa.png)
+
+Figure 1 10. Fluxomic IROA protocol.
+
+The use of 5% provides a mechanism to identify all metabolic pools and exclude all non-biological signal in a completely unbiased, and non-targeted fashion.  The flow of the tracer into any metabolic pool will be determined by the presence of a perturbation of the shape of the 5% 13C envelope.  All of the molecular identification aspects of IROA are still supported.
 
