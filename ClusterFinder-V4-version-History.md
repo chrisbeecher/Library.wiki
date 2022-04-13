@@ -12,7 +12,7 @@ Version 4.0.X - complete rewrite of base code from CFV3:
 Subsequent releases:
 
 version 4.1.10 :
-* reintegration of targeted search for better quantitation,
+* Added reintegration of targeted search for better quantitation,
 * library handling improved, multiple libraries supported in any search,
 * plus discovered bugs and errors
 
