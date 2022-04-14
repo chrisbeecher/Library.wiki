@@ -165,17 +165,20 @@ Figure 1-12 The effect of suppression on natural abundance signals, IROA-IS sign
 3)	Once unsuppressed levels have been determined it is possible to apply a MSTUS normalization  and normalize all of the samples to the IROA-IS.
 The steps above represent the path to better quantitation, and ClusterFinder will automatically make all of these calculations.  When you, the user, exports your data for statistical analysis the ClusterFinder data export will provide you with the raw data (as seen), the ratio, the suppression-corrected data, and the normalized data. Based on your needs and experimental design you should choose the appropriate dataset.  
 
-Advantages of the IROA® protocols
+## Advantages of the IROA® protocols
+
 The IROA technology directly addresses the majority of metabolomic bottlenecks:
-•	Variability is removed.  In a typical IROA experiment, the same cell pool is used to create both control and experimental samples.  This removes the biological variability.
-•	Removes sample-to-sample variance, fewer samples are required.  The Control and Experimental samples are run as a single composite sample, reducing the number of analytical samples in half and removing all analytical variance.
-•	Overcomes suppression.  Identical molecules are labeled with either U-5% 13C or U-95% 13C, experience the same ionization efficiency and suppression during MS analysis.
-•	Artifacts and noise are removed resulting in greater clarity and accuracy.  Molecules from each biological system (Experimental and Control) have a unique isotopic signature; all unsigned molecules (artifacts/noise) can be removed from dataset, decreasing the number of “observations” and false discovery rate.   
-•	Compound identification of unknowns. Because samples are isotopically-labeled, a molecular formula for each biochemical compound can be calculated using accurate mass and the number of compounds and the compound readily identified.  Quantitative accuracy. The IROA protocol creates a common, central biochemical point of reference (an Internal Standard for every metabolite measured) that is embedded in every sample thereby enabling measurements of samples with quantitative exactness.
-•	Amenable to a completely automated solution (via software).  ClusterFinder software removes irrelevant data, identifies and quantitates molecules of interest. 
-•	Very broadly applicable. The IROA experimental system can be used to test many stressing agents including chemical, genetic, environmental or any element or combination of elements that induces physiological alteration.
+
+* Variability is removed.  In most IROA experiments, the same Internal standards are used in both control and experimental samples.  This removes the biological variability.
+* In Phenotypic and TruQuant protocols sample-to-sample variance is controlled, so fewer samples are required. In Phenotypic experimental designs, the Control and Experimental samples are run as a single composite sample, reducing the number of analytical samples in half and removing all analytical variance. In the TruQuant experimental designs, sample-to-sample normalization completely removes sample size differences. 
+* Overcomes suppression.  Identical molecules are labeled with either U-5% 13C or U-95% 13C, experience the same ionization efficiency and suppression during MS analysis.
+* Artifacts and noise are removed resulting in greater clarity and accuracy.  Molecules from each biological system (Experimental and Control) have a unique isotopic signature; all unsigned molecules (artifacts/noise) can be removed from dataset, decreasing the number of “observations” and false discovery rate. 
+* Compound identification of known compounds in the LTRS.  The LTRS is very well characterized and the reproducibility of its peaks assures that these peaks will be recognized under all circumstances.  The identified peaks are characterize as specific adducts, or fragments in a majority of cases.  (Normally, these would be identified as "unknowns".) The verification of peak identity in LTRS makes the identification of peaks in experimental samples more certain.   
+* Compound identification of unknowns. Because samples are isotopically-labeled, a molecular formula for each biochemical compound can be calculated using accurate mass and the number of compounds and the compound readily identified.  Quantitative accuracy. The IROA protocol creates a common, central biochemical point of reference (an Internal Standard for every metabolite measured) that is embedded in every sample thereby enabling measurements of samples with quantitative exactness.
+* Amenable to a completely automated solution (via software).  ClusterFinder software removes irrelevant data, identifies and quantitates molecules of interest. 
+* Very broadly applicable. The IROA experimental system can be used to test many stressing agents including chemical, genetic, environmental or any element or combination of elements that induces physiological alteration.
 Saves time, effort and related costs. Since there is an internal standard for every compound measured, the number of replicates required for each experiment can be considerably reduced.
-•	Suppression correction, and normalization are performed completely within the ClusterFinder processing.
+* Suppression correction, and sample-to-sample normalization are performed completely within the ClusterFinder processing.
 
 
 [Back to home screen](https://github.com/chrisbeecher/Library/wiki/IROA-Technologies-Wiki)
